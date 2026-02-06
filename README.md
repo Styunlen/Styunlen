@@ -69,11 +69,11 @@ You can click the Preview link to take a look at your changes.
 ### 😊 <a href="https://styunlen.cn/" target="_blank">Recent Blog</a>
   
 <!-- START_SECTION:blog -->
+* <a href='https://styunlen.cn/archives/post-1711.html' target='_blank'>如何让neovim 集成 jupyter</a> - 2026-02-05 12:28
 * <a href='https://styunlen.cn/archives/post-1745.html' target='_blank'>放弃吧？不！Hue 在 Linux ARM64 上的绝境求生指南</a> - 2025-11-30 20:05
 * <a href='https://styunlen.cn/archives/post-1728.html' target='_blank'>HomeAssistant 折腾日记——nginx 反向代理配置</a> - 2025-11-25 08:19
 * <a href='https://styunlen.cn/archives/post-1726.html' target='_blank'>《震耳欲聋》观后感（带剧透）</a> - 2025-10-03 23:37
 * <a href='https://styunlen.cn/archives/post-1716.html' target='_blank'>让SDKMAN的JDK在macOS上「合法上岗」的全套骚操作</a> - 2025-05-12 13:45
-* <a href='https://styunlen.cn/archives/post-1714.html' target='_blank'>告别误触复制！tmux 鼠标滚动的正确开启姿势</a> - 2025-03-18 19:19
 <!-- END_SECTION:blog -->
   
 </td>
