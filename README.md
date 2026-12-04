@@ -80,7 +80,14 @@ You can click the Preview link to take a look at your changes.
 
 ### 😊 <a href="https://styunlen.cn/" target="_blank">Recent Blog</a>
   
-<!-- BLOG-POST-LIST:START -->* <a href='https://styunlen.cn/archives/post-1846.html' target='_blank'>别让评论憋在文末了：让想法跟着文字串门</a> - 2026-09-07 12:41* <a href='https://styunlen.cn/archives/post-1838.html' target='_blank'>缓存复仇记：挡在我完美缓存前面的，是那个更傻的缓存</a> - 2026-08-27 01:36* <a href='https://styunlen.cn/archives/post-1824.html' target='_blank'>我以为能给站点请个会动的吉祥物，结果来了个 64×64 的方块人</a> - 2026-08-22 01:54* <a href='https://styunlen.cn/archives/post-1819.html' target='_blank'>我的缓存会自己补货：LruLink 与三个并行功能分支</a> - 2026-08-19 08:03* <a href='https://styunlen.cn/archives/post-1812.html' target='_blank'>Maltose：15 天重构博客，先写了 29 份 ADR 才敢写代码</a> - 2026-08-19 06:37<!-- BLOG-POST-LIST:END -->
+<!-- BLOG-POST-LIST:START -->
+* <a href='https://styunlen.cn/archives/post-1846.html' target='_blank'>别让评论憋在文末了：让想法跟着文字串门</a> - 2026-09-07 12:41
+* <a href='https://styunlen.cn/archives/post-1838.html' target='_blank'>缓存复仇记：挡在我完美缓存前面的，是那个更傻的缓存</a> - 2026-08-27 01:36
+* <a href='https://styunlen.cn/archives/post-1824.html' target='_blank'>我以为能给站点请个会动的吉祥物，结果来了个 64×64 的方块人</a> - 2026-08-22 01:54
+* <a href='https://styunlen.cn/archives/post-1819.html' target='_blank'>我的缓存会自己补货：LruLink 与三个并行功能分支</a> - 2026-08-19 08:03
+* <a href='https://styunlen.cn/archives/post-1812.html' target='_blank'>Maltose：15 天重构博客，先写了 29 份 ADR 才敢写代码</a> - 2026-08-19 06:37
+
+<!-- BLOG-POST-LIST:END -->
   
 </td>
 </tr>
