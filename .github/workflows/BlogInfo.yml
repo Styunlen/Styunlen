@@ -4,18 +4,25 @@ on:
   schedule:
     - cron: '0 0 * * *'
   workflow_dispatch:
-  push:
-    branches:
-      - main
+
+concurrency:
+  group: readme-write
+  cancel-in-progress: false
+
+permissions:
+  contents: write
 
 jobs:
-  update-social:
+  update-blog:
     runs-on: ubuntu-latest
     steps:
-      - uses: styunlen/social-readme@master
+      - uses: actions/checkout@v6
+      - uses: gautamkrishnar/blog-post-workflow@v1
         with:
-          blog_rss_link: https://styunlen.cn/feed    #your blog rss link
-          blog_limit: 5 # blog数量
-          douban_name: syunlen
-          douban_limit: 5 # 豆瓣最新动态数量
-          commit_message: Updated blog info # commit说明
+          feed_list: 'https://styunlen.cn/feed'
+          max_post_count: '5'
+          readme_path: './README.md'
+          template: "* <a href='$url' target='_blank'>$title</a> - $date"
+          date_format: 'UTC:yyyy-mm-dd HH:MM'
+          enable_keepalive: 'true'
+          commit_message: 'Updated blog info'
