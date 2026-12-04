@@ -1,0 +1,28 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "last_run": "2026-12-04T06:02:18.951Z",
+    "root": "/Users/styunlen/WorkDir/Develop/Styunlen",
+    "include_patterns": [
+      "README.md",
+      "AGENTS.md",
+      "codemap.md",
+      ".github/workflows/*.yml"
+    ],
+    "exclude_patterns": [
+      "**/*.svg",
+      ".slim/**",
+      ".DS_Store",
+      ".git/**"
+    ],
+    "exceptions": []
+  },
+  "file_hashes": {
+    "AGENTS.md": "0590e3f94c074c9a10fd549c80b4d6c1",
+    "README.md": "b7738cec89c6b3ff2a77a9bcdd835d8b",
+    "codemap.md": "b73cfbbb4a7afe03fdbfa1cc2a1196dc"
+  },
+  "folder_hashes": {
+    ".": "b327f6d5226d6df9d0aec22dae829b7a"
+  }
+}
