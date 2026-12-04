@@ -46,15 +46,18 @@ schedule (cron 0 0 * * *) │ workflow_dispatch
           gautamkrishnar/blog-post-workflow@v1
             feed_list  = https://styunlen.cn/feed
             max_post_count = 5
-            template   = "* <a href='$url' target='_blank'>$title</a> - $date"
+            template   = "* <a href='$url' target='_blank'>$title</a> - $date$newline"
             date_format= UTC:yyyy-mm-dd HH:MM
+            tag_post_pre_newline = true
             enable_keepalive = true
                           │
         fetch RSS → rewrite BLOG-POST-LIST region → commit & push to main
 ```
 
 `push` is deliberately **not** a trigger: `enable_keepalive` commits daily, so a `push` trigger
-would create a self-sustaining loop.
+would create a self-sustaining loop. `$newline` must end the `template` **and**
+`tag_post_pre_newline: true` must be set — without both, all posts concatenate onto a single line,
+which Markdown renders as one inline HTML block instead of a list.
 
 ### Card regeneration — `.github/workflows/cards.yml`
 
