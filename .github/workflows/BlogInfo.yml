@@ -22,7 +22,8 @@ jobs:
           feed_list: 'https://styunlen.cn/feed'
           max_post_count: '5'
           readme_path: './README.md'
-          template: "* <a href='$url' target='_blank'>$title</a> - $date"
+          template: "* <a href='$url' target='_blank'>$title</a> - $date$newline"
           date_format: 'UTC:yyyy-mm-dd HH:MM'
+          tag_post_pre_newline: 'true'
           enable_keepalive: 'true'
           commit_message: 'Updated blog info'
