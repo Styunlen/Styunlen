@@ -25,6 +25,7 @@ jobs:
           template: '<tr>$description<td><a href="$url"><b>$title</b></a><br><sub>$date</sub></td></tr>$newline'
           date_format: 'UTC:yyyy-mm-dd HH:MM'
           tag_post_pre_newline: 'true'
+          disable_html_encoding: 'true'
           item_exec: |
             const raw = Object.values(item).filter(v => typeof v === 'string').join(' ');
             const m = raw.match(/<img[^>]+src=["']([^"']+)["']/i);
