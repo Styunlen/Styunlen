@@ -46,18 +46,33 @@ schedule (cron 0 0 * * *) │ workflow_dispatch
           gautamkrishnar/blog-post-workflow@v1
             feed_list  = https://styunlen.cn/feed
             max_post_count = 5
-            template   = "* <a href='$url' target='_blank'>$title</a> - $date$newline"
+            template   = "<tr>$description<td><a href=\"$url\"><b>$title</b></a><br><sub>$date</sub></td></tr>$newline"
             date_format= UTC:yyyy-mm-dd HH:MM
-            tag_post_pre_newline = true
+            tag_post_pre_newline = false
+            disable_html_encoding = true
+            item_exec  = extract first <img> from content:encoded, rewrite -WxH → -300x<scaled>
+            retry_count = 2
             enable_keepalive = true
                           │
         fetch RSS → rewrite BLOG-POST-LIST region → commit & push to main
 ```
 
 `push` is deliberately **not** a trigger: `enable_keepalive` commits daily, so a `push` trigger
-would create a self-sustaining loop. `$newline` must end the `template` **and**
-`tag_post_pre_newline: true` must be set — without both, all posts concatenate onto a single line,
-which Markdown renders as one inline HTML block instead of a list.
+would create a self-sustaining loop.
+
+Four non-obvious requirements, each learned by breaking it:
+
+1. `$newline` must end the `template`, otherwise all posts concatenate onto one line.
+2. `disable_html_encoding: 'true'` is mandatory — its default is `'false'`, which escapes the
+   `$description` HTML into `&lt;td&gt;` and prints raw markup on the page. (The action's own check
+   is inverted: `disable = input !== 'false'`.)
+3. `tag_post_pre_newline: 'false'` — with `true` the action inserts a blank line before `END`, which
+   terminates the Markdown HTML block wrapping the table.
+4. The RSS feed exposes **no** featured-image field (`media:content`, `media:thumbnail` are absent;
+   `enclosure` is theme junk pointing at `example.com`). `item_exec` pulls the first `<img>` out of
+   `content:encoded` and rewrites WordPress' `-1024x…` derivative to its `-300x…` sibling
+   (≈57–155 KB instead of 520 KB–1.4 MB). Degradation is soft: no image → no thumbnail cell, list
+   still renders.
 
 ### Card regeneration — `.github/workflows/cards.yml`
 
