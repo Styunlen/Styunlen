@@ -22,8 +22,17 @@ jobs:
           feed_list: 'https://styunlen.cn/feed'
           max_post_count: '5'
           readme_path: './README.md'
-          template: "* <a href='$url' target='_blank'>$title</a> - $date$newline"
+          template: '<tr>$description<td><a href="$url"><b>$title</b></a><br><sub>$date</sub></td></tr>$newline'
           date_format: 'UTC:yyyy-mm-dd HH:MM'
           tag_post_pre_newline: 'true'
+          item_exec: |
+            const raw = Object.values(item).filter(v => typeof v === 'string').join(' ');
+            const m = raw.match(/<img[^>]+src=["']([^"']+)["']/i);
+            let img = m ? m[1] : '';
+            const sm = img.match(/-(\d+)x(\d+)\.(png|jpe?g|webp)$/i);
+            if (sm) { const w = +sm[1], h = +sm[2]; img = img.replace(`-${w}x${h}.`, `-300x${Math.round(h * 300 / w)}.`); }
+            post.description = img ? `<td width="130"><a href="${post.url}"><img src="${img}" width="120" alt=""></a></td>` : '';
+          retry_count: '2'
+          retry_wait_time: '10'
           enable_keepalive: 'true'
           commit_message: 'Updated blog info'
