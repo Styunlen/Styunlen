@@ -78,11 +78,11 @@ You can click the Preview link to take a look at your changes.
 ### 😊 <a href="https://styunlen.cn/" target="_blank">Recent Blog</a>
   
 <table>
-<!-- BLOG-POST-LIST:START --><tr><td width="130"><a href="https://styunlen.cn/archives/post-1941.html"><img src="https://styunlen.cn/wp-content/uploads/2026/12/1797953595-fig05-am.svg" width="120" alt=""></a></td><td><a href="https://styunlen.cn/archives/post-1941.html"><b>AM 把声音藏在幅度里：为什么一打雷它就哑</b></a><br><sub>2026-12-22 17:07</sub></td></tr>
+<!-- BLOG-POST-LIST:START --><tr><td width="130"><a href="https://styunlen.cn/archives/post-1985.html"><img src="https://styunlen.cn/wp-content/uploads/2026/12/1798631870-1798631869-publish-photo-c586f7cb-f27f-4d4a-8e25-e7ae85e787d5-0-1024x572-1.jpeg" width="120" alt=""></a></td><td><a href="https://styunlen.cn/archives/post-1985.html"><b>macOS 27 到底要不要升？从一张几十毫瓦的功耗图说起</b></a><br><sub>2026-12-31 19:28</sub></td></tr>
+<tr><td width="130"><a href="https://styunlen.cn/archives/post-1941.html"><img src="https://styunlen.cn/wp-content/uploads/2026/12/1797953595-fig05-am.svg" width="120" alt=""></a></td><td><a href="https://styunlen.cn/archives/post-1941.html"><b>AM 把声音藏在幅度里：为什么一打雷它就哑</b></a><br><sub>2026-12-22 17:07</sub></td></tr>
 <tr><td width="130"><a href="https://styunlen.cn/archives/post-1929.html"><img src="https://styunlen.cn/wp-content/uploads/2026/12/1797580727-fig04-doppler.svg" width="120" alt=""></a></td><td><a href="https://styunlen.cn/archives/post-1929.html"><b>高速上 FM 为什么还听得清：多普勒只挪频率，多径才毁波形</b></a><br><sub>2026-12-18 08:03</sub></td></tr>
 <tr><td width="130"><a href="https://styunlen.cn/archives/post-1922.html"><img src="https://styunlen.cn/wp-content/uploads/2026/12/1797420572-fig03-signal-noise.svg" width="120" alt=""></a></td><td><a href="https://styunlen.cn/archives/post-1922.html"><b>信号满格却跑不动：SINR 才是那个说真话的指标</b></a><br><sub>2026-12-16 14:12</sub></td></tr>
 <tr><td width="130"><a href="https://styunlen.cn/archives/post-1917.html"><img src="https://styunlen.cn/wp-content/uploads/2026/12/1797417358-fig01-wavelength.svg" width="120" alt=""></a></td><td><a href="https://styunlen.cn/archives/post-1917.html"><b>带宽不是网速：一根天线能扛多少数据，由它决定</b></a><br><sub>2026-12-16 10:43</sub></td></tr>
-<tr><td><a href="https://styunlen.cn/archives/post-1896.html"><b>−90 和 −100 dBm 差的不只是 10：一次把 dB 家族讲清</b></a><br><sub>2026-12-16 05:39</sub></td></tr>
 <!-- BLOG-POST-LIST:END -->
 </table>
   
